@@ -1,0 +1,14 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+- intent: ask_route
+  examples: |
+    - best route from A to B
+    - suggest an optimal route
+- intent: ask_explain
+  examples: |
+    - explain the result
+    - why this route

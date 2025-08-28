@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+pulp
+pyomo
+ortools
+rasa==3.6.20
+transformers
+accelerate
+torch
+uvicorn
+fastapi
+pydantic
+rich
+networkx

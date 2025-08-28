@@ -1,0 +1,14 @@
+version: "3.1"
+stories:
+- story: greet and help
+  steps:
+  - intent: greet
+  - action: utter_greet
+- story: ask route
+  steps:
+  - intent: ask_route
+  - action: utter_ask_route
+- story: ask explain
+  steps:
+  - intent: ask_explain
+  - action: utter_explain
